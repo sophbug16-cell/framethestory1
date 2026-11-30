@@ -1,0 +1,345 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frame the Story | Fiat Photography</title>
+  <style>
+    :root {
+      --burgundy: #762b45;
+      --gold: #a58a5a;
+      --cream: #f8f5ef;
+      --light-burgundy: #eadde2;
+      --light-gold: #e8dfcf;
+      --dark: #292a2c;
+      --white: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--dark);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
+    /* HEADER */
+    header {
+      background: var(--burgundy);
+      color: var(--white);
+      padding: 35px 6%;
+      border-bottom: 7px solid var(--gold);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+    header h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(27px, 4vw, 44px);
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+    header p {
+      margin: 0;
+      font-size: 18px;
+    }
+    .monogram {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 54px;
+      font-style: italic;
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      width: 95px;
+      height: 95px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    /* MAIN PAGE */
+    main {
+      max-width: 900px;
+      margin: 55px auto;
+      padding: 0 25px;
+    }
+    h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--burgundy);
+    }
+    .intro-title {
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+    .gold-line {
+      border: 0;
+      border-top: 2px solid var(--gold);
+      margin: 25px 0;
+    }
+    .details {
+      font-size: 17px;
+      margin: 18px 0;
+    }
+    .details strong {
+      color: var(--burgundy);
+    }
+    /* SECTION CARDS */
+    .section-card {
+      background: var(--white);
+      border: 1px solid #ded5c8;
+      border-radius: 8px;
+      margin: 35px 0;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(40, 30, 20, 0.06);
+    }
+    .section-heading {
+      background: var(--light-burgundy);
+      padding: 20px 28px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .section-heading h2 {
+      margin: 0;
+      font-size: 27px;
+    }
+    .section-content {
+      padding: 25px 30px;
+    }
+    /* REQUIRED ITEMS */
+    .needed-list {
+      list-style-type: square;
+      padding-left: 25px;
+      margin: 0;
+    }
+    .needed-list li {
+      padding: 10px 0;
+      border-bottom: 1px dotted var(--gold);
+    }
+    .needed-list li:last-child {
+      border-bottom: none;
+    }
+    /* INSTRUCTION STEPS */
+    .step {
+      padding: 20px 0;
+      border-bottom: 1px solid #e8dfcf;
+    }
+    .step:last-child {
+      border-bottom: none;
+    }
+    .step h3 {
+      font-size: 21px;
+      margin: 0 0 8px;
+    }
+    .step-number {
+      color: var(--gold);
+      font-weight: bold;
+      margin-right: 8px;
+    }
+    /* MEDIA */
+    .media-placeholder {
+      background: var(--light-gold);
+      border: 1px dashed var(--gold);
+      padding: 25px;
+      text-align: center;
+      border-radius: 5px;
+      margin: 20px 0;
+    }
+    .media-placeholder p {
+      margin: 0;
+    }
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      height: 0;
+      margin-top: 20px;
+    }
+    .video-container iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    a {
+      color: var(--burgundy);
+      font-weight: bold;
+    }
+    footer {
+      background: var(--burgundy);
+      color: var(--white);
+      text-align: center;
+      padding: 25px;
+      margin-top: 60px;
+      border-top: 6px solid var(--gold);
+    }
+    footer p {
+      margin: 5px;
+    }
+    @media (max-width: 600px) {
+      header {
+        padding: 25px;
+      }
+      .monogram {
+        width: 65px;
+        height: 65px;
+        font-size: 36px;
+      }
+      main {
+        margin: 30px auto;
+        padding: 0 16px;
+      }
+      .section-content {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Frame the Story</h1>
+      <p>A Photojournalism Guide for JOUR 108</p>
+    </div>
+    <div class="monogram" aria-label="Fiat Photography monogram">
+      F
+    </div>
+  </header>
+  <main>
+    <!-- SECTION ONE: INTRODUCTION -->
+    <section>
+      <h2 class="intro-title">
+        Capture the Moment: A Beginner's Guide to Photojournalism
+      </h2>
+      <hr class="gold-line">
+      <p class="details">
+        <strong>Time needed:</strong> 15–20 minutes
+        <br>
+        <strong>Skill level:</strong> Beginner
+      </p>
+      <hr class="gold-line">
+      <p>
+        A powerful photograph can tell a story before a reader even begins
+        an article. Photojournalism combines photography and reporting to
+        document real people, places, and events. Whether you are covering
+        a campus event or photographing a news story, these steps will help
+        you create meaningful images while respecting the people in front
+        of your camera.
+      </p>
+    </section>
+    <!-- SECTION TWO: MATERIALS -->
+    <section class="section-card">
+      <div class="section-heading">
+        <h2>Things You'll Need</h2>
+      </div>
+      <div class="section-content">
+        <ul class="needed-list">
+          <li>Camera or smartphone</li>
+          <li>Fully charged battery</li>
+          <li>Memory card or available storage</li>
+          <li>Notebook or notes app</li>
+          <li>Permission to photograph when required</li>
+        </ul>
+      </div>
+    </section>
+    <!-- SECTION THREE: INSTRUCTIONS -->
+    <section class="section-card">
+      <div class="section-heading">
+        <h2>How to Capture a News Photograph</h2>
+      </div>
+      <div class="section-content">
+        <div class="step">
+          <h3><span class="step-number">01</span>Know the story</h3>
+          <p>
+            Before taking pictures, learn what is happening, who is involved,
+            and why the event matters. Think about what readers need to see
+            to understand the story.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">02</span>Prepare your camera</h3>
+          <p>
+            Check your battery, storage, and camera settings. Make sure your
+            lens is clean and your equipment is ready before the moment begins.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">03</span>Look for good light</h3>
+          <p>
+            Pay attention to where the light is coming from. Whenever possible,
+            use natural light and avoid distracting shadows or overly bright
+            backgrounds.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">04</span>Compose your photograph</h3>
+          <p>
+            Keep the subject clear and remove distractions from the frame.
+            Try different angles and distances to show the scene in an
+            interesting, understandable way.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">05</span>Capture the moment</h3>
+          <p>
+            Watch what is happening instead of only looking through the
+            camera. Take several photographs, especially when people are
+            interacting or something important is unfolding.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">06</span>Stay truthful</h3>
+          <p>
+            Do not stage or alter a news photograph in a way that changes
+            what happened. Respect your subjects and represent the scene
+            honestly.
+          </p>
+        </div>
+        <div class="step">
+          <h3><span class="step-number">07</span>Choose and caption</h3>
+          <p>
+            Select the strongest accurate image. Write a caption identifying
+            the people, place, and event, and explain what is happening.
+            Double-check names and details before submitting.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- PHOTO EXAMPLE -->
+    <section class="section-card">
+      <div class="section-heading">
+        <h2>See Photojournalism in Action</h2>
+      </div>
+      <div class="section-content">
+        <div class="media-placeholder">
+          <p><strong>Flickr photograph goes here</strong></p>
+          <p>
+            Replace this box with a Flickr embed of a news photograph.
+            Include the photographer's credit and link.
+          </p>
+        </div>
+        <h3>Learn from the Professionals</h3>
+        <div class="video-container">
+          <iframe
+            src="YOUTUBE_EMBED_LINK_HERE"
+            title="Photojournalism tutorial"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+    <p>
+      <strong>Remember:</strong> Your photograph should inform the audience
+      and preserve the truth of the moment.
+    </p>
+  </main>
+  <footer>
+    <p><strong>FIAT PHOTOGRAPHY</strong></p>
+    <p>Simple • Faith • Professional</p>
+    <p>Frame the story. Respect the truth.</p>
+  </footer>
+</body>
+</html>
